@@ -1,0 +1,6 @@
+{
+  "name": "Buxar Frontier",
+  "description": "First-person 3D stealth, reconnaissance, and outpost liberation vertical slice set along the Karmanasha Canal checkpoint with integrated Gemini tactical intelligence and Google Tasks mission sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
